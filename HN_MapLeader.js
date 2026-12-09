@@ -35,7 +35,7 @@
  * Changlog:
  * 1.1 - Added help description and cleaned up some redundant validation.
  * 1.0 - A wild plugin appeared!
-
+ *        (ง •̀_•́)ง
  */
 
 (function() {
